@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #17131f;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 340px;
+    padding: 25px;
+    border-radius: 25px;
+    background: #252032;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.5);
+}
+
+h2 {
+    color: #d9c4ff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background: #17131f;
+    color: #ffffff;
+    font-size: 30px;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border: none;
+    border-radius: 14px;
+    background: #393247;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #57466f;
+    transform: scale(1.05);
+}
+
+.history {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #57466f;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.history h3 {
+    color: #d9c4ff;
+}
+
+.clear-history {
+    height: auto;
+    padding: 7px 12px;
+    font-size: 12px;
+    background: #684a91;
+}
+
+.history-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    background: #393247;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.history-item:hover {
+    background: #57466f;
+}
+
+.history-item p {
+    color: #c9a5f5;
+    margin-top: 5px;
+}
+
+.empty-history {
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+    padding: 10px;
+}
+
+
+.operator {
+    background: #684a91;
+    color: #ffffff;
+}
+
+.clear {
+    background: #a879c7;
+    color: #ffffff;
+}
+
+.equal {
+    background: #c9a5f5;
+    color: #21152e;
+    font-weight: bold;
+}
+
+.equal:hover {
+    background: #dfc7ff;
+}
